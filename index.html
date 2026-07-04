@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plomero Exprés</title>
+<style>
+    body { margin:0; font-family: Arial, sans-serif; background:#0f0f10; color:white; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:15px 40px; background:#000; position:sticky; top:0; }
+    .logo { font-weight:bold; font-size:20px; color:#ffd200; }
+    nav a { color:white; margin:0 12px; text-decoration:none; font-size:14px; }
+    .cta button { margin-left:10px; padding:10px 15px; border:none; cursor:pointer; border-radius:5px; }
+    .btn-yellow { background:#ffd200; color:#000; font-weight:bold; }
+    .btn-green { background:#25d366; color:#fff; }
+
+    .hero {
+        background: url('hero.jpg') center/cover no-repeat;
+        height: 80vh;
+        display:flex;
+        align-items:center;
+        padding:60px;
+        position:relative;
+    }
+    .hero::after {
+        content:"";
+        position:absolute;
+        inset:0;
+        background:rgba(0,0,0,0.6);
+    }
+    .hero-content {
+        position:relative;
+        max-width:600px;
+    }
+    .hero h1 { font-size:40px; margin:0; }
+    .hero p { font-size:16px; margin-top:10px; }
+
+    .section { padding:50px 40px; }
+    .services { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
+    .card { background:#1a1a1a; padding:20px; border-radius:10px; text-align:center; }
+    .card img { width:50px; margin-bottom:10px; }
+
+    .contact { display:flex; gap:30px; flex-wrap:wrap; }
+    .box { flex:1; min-width:250px; background:#1a1a1a; padding:20px; border-radius:10px; }
+
+    footer { text-align:center; padding:20px; background:#000; margin-top:40px; }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">PLOMERO <span style="color:white;">EXPRÉS</span></div>
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Contacto</a>
+    </nav>
+    <div class="cta">
+        <button class="btn-yellow">Llamar Ahora</button>
+        <button class="btn-green">WhatsApp</button>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Soluciones de Plomería Rápidas y Confiables</h1>
+        <p>Atención 24/7 para tu hogar y negocio. Servicio garantizado y precios accesibles.</p>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Nuestros Servicios</h2>
+    <div class="services">
+        <div class="card">🚰 Fugas de agua</div>
+        <div class="card">🛠 Destapes de tuberías</div>
+        <div class="card">🚽 Instalación de inodoros</div>
+        <div class="card">🚿 Duchas y lavamanos</div>
+        <div class="card">🔧 Reparación de grifos</div>
+        <div class="card">🏠 Servicio a domicilio</div>
+        <div class="card">⚙ Mantenimiento</div>
+        <div class="card">🚨 Emergencias 24/7</div>
+    </div>
+</section>
+
+<section class="section contact">
+    <div class="box">
+        <h3>Contáctanos</h3>
+        <p>📞 6517-1008</p>
+        <p>📱 WhatsApp disponible</p>
+        <p>⚡ Atención 24/7</p>
+    </div>
+    <div class="box">
+        <h3>Solicitud de Cotización</h3>
+        <p>Nombre</p>
+        <p>Teléfono</p>
+        <p>Mensaje</p>
+        <button class="btn-green">Enviar por WhatsApp</button>
+    </div>
+</section>
+
+<footer>
+    © 2026 Plomero Exprés - Todos los derechos reservados
+</footer>
+
+</body>
+</html>
